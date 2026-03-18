@@ -1,0 +1,50 @@
+name: retro_launcher
+description: A sample retro game launcher for Android
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Launching emulators via Android Intents
+  android_intent_plus: ^5.0.1
+
+  # File system access
+  path_provider: ^2.1.1
+
+  # Permission handling
+  permission_handler: ^11.1.0
+
+  # Local database for game cache
+  hive_flutter: ^1.1.0
+
+  # Image caching for boxart
+  cached_network_image: ^3.3.0
+
+  # HTTP for scraping APIs
+  dio: ^5.4.0
+
+  # Settings persistence
+  shared_preferences: ^2.2.2
+
+  # Icons
+  cupertino_icons: ^1.0.6
+  material_design_icons_flutter: ^7.0.7296
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.7
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/system_logos/
